@@ -6,4 +6,4 @@ RHEL 9 で作業
 
 ## About requirements
 
-dnfで autoconf , automake , perl-Sys-Hostname , perl-version を入れる必要がある。
+dnfで autoconf , automake , perl-Sys-Hostname , perl-version , sendmail を入れる必要がある。
